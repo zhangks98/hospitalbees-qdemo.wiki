@@ -98,7 +98,7 @@ Notfiy the head of the queue
 curl -X PUT "http://localhost:8080/queues/notify"
 ```
 
-### **DELETE** - /queues/0001/complete
+### **PUT** - /queues/0001/complete
 
 #### Description
 Make the queue number complete and remove from the repository
@@ -107,7 +107,7 @@ Must notify first
 #### CURL
 
 ```sh
-curl -X DELETE "http://localhost:8080/queues/0001/complete"
+curl -X PUT "http://localhost:8080/queues/0001/complete"
 ```
 
 #### Path Parameters
