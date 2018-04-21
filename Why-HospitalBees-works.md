@@ -45,7 +45,7 @@ The purpose of our app is to save people's time when visiting the clinic. When t
 * If travel time >= actual queue waiting time, the user can immediately see the doctor by the time he / she arrives
 * If travel time < actual queue waiting time, the user need to wait for {travel time - actual queue waiting time}
 
-Therefore by using our insertion algorithm, the actual time it takes to see the doctor is max {travel time, actual queue waiting time}, which means that our 
+Therefore by using our [insertion algorithm](https://drive.google.com/file/d/1r_45qO3Hvkm0BnTFtrSOqlcUKvN3yWzQ/view?usp=sharing), the actual time it takes to see the doctor is max {travel time, actual queue waiting time}, which means that our 
 
 `ETA = max {estimated travel time, estimated queue waiting time}`
 
