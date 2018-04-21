@@ -1,5 +1,3 @@
-# Why HospitalBees works
-
 This is an internal meeting note while deciding the total wait time calculation, but it also gives insight on why the whole concept of queue number insertion works. 
 
 **Section 2 - 4** is especially relevant to it.
